@@ -1,6 +1,6 @@
 # US Software Engineering Internships
 
-**1294 open internships** you haven't applied to · **843 new** since the last check ·
+**1292 open internships** you haven't applied to · **840 new** since the last check ·
 **149** posted in the last 7 days · **0** applied · data as of 2026-12-19
 
 Refreshed every 6 hours by GitHub Actions (`.github/workflows/internships.yml`) from the
@@ -249,7 +249,6 @@ the rest don't say, so check the posting.
 | Textron | Software Engineer 1 Intern | Hunt Valley, Cockeysville, MD | — | 2026-12-07 | Not stated | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) |
 | Microsoft | Software Engineer Intern - CoreAI | SF, Redmond, WA, NYC | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985) |
-| OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989) |
@@ -587,7 +586,6 @@ the rest don't say, so check the posting.
 | Obsidian Entertainment | Gameplay Engineer Intern | Irvine, CA | Summer 2027 | 2026-10-30 | Not stated | [Apply](https://obsidian.applytojob.com/apply/zxhj1ePGcR/Gameplay-Engineer-2027-Summer-Internship) |
 | Nintendo | Software Engineer Intern - Performance Tools | Redmond, WA | Summer 2027 | 2026-10-30 | Not stated | [Apply](https://careers.nintendo.com/?gh_jid=4473568009) |
 | Nintendo | Software Engineer Intern - Graphics | Redmond, WA | Summer 2027 | 2026-10-30 | Not stated | [Apply](https://careers.nintendo.com/?gh_jid=4473550009) |
-| Itron | Systems Engineer Intern | West Union, SC | Spring 2027 | 2026-10-30 | Not stated | [Apply](https://itron.wd5.myworkdayjobs.com/Early_Careers/job/United-States-of-America-South-Carolina-West-Union/Intern---Systems-Engineer--Spring-2027-_JR102789-1) |
 | Carnegie Mellon University | Full-Stack Software Development Intern | Pittsburgh, PA | Fall 2026 | 2026-10-30 | Not stated | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2) |
 | Carnegie Mellon University | Agentic Development Intern | Pittsburgh, PA | Fall 2026 | 2026-10-30 | Not stated | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Agentic-Development-Intern_2025292-1) |
 | Carnegie Mellon University | Enabling Mission Capability at Scale Intern | Pittsburgh, PA | Summer 2027 | 2026-10-30 | Not stated | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
@@ -836,7 +834,6 @@ the rest don't say, so check the posting.
 | Hewlett Packard Enterprise | Software Engineer Intern | Andover, MA, Bloomington, MN, San Jose, CA +7 more | — | 2026-08-28 | Not stated | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer-Intern_1213625) |
 | Federal Home Loan Bank of Des Moines | Application Development Co-op | Des Moines, IA | — | 2026-08-28 | Not stated | [Apply](https://wd5.myworkdaysite.com/recruiting/vhr_fhlbdm/careers/job/Des-Moines/Application-Development-Co-Op_REQ00683) |
 | HP Inc. | Software and Engineering Intern - Imaging and Print | Corvallis, OR | Summer 2027 | 2026-08-28 | Not stated | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1) |
-| HP Inc. | Software and Engineering Intern - Imaging and Print | Corvallis, OR | Summer 2027 | 2026-08-28 | Not stated | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142) |
 | Esri | Software Development Engineer Intern | Redlands, CA | Summer 2027 | 2026-08-25 | Not stated | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5217883007) |
 | Meridian Partners | Cloud Software Engineer Co-op | Cambridge, MA | Fall 2026 | 2026-08-25 | Not stated | [Apply](https://job-boards.greenhouse.io/morsecorpcoop/jobs/7967614003) |
 | Brunswick | G3 Software Engineer Intern | Oshkosh, WI | Summer 2027 | 2026-08-25 | Not stated | [Apply](https://brunswick.wd1.myworkdayjobs.com/en-US/search/job/Oshkosh-WI/Mercury-Marine--Software-Validation-Intern_JR-051160) |
@@ -1255,7 +1252,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Textron | Software Engineer 1 Intern | Hunt Valley, Cockeysville, MD | — | 2026-12-07 | Not stated | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346600) |
 | Microsoft | Software Engineer Intern - CoreAI | SF, Redmond, WA, NYC | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114913) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003985) |
-| OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003986-1) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003987) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003993) |
 | OCLC | Software Engineer Intern | Dublin, OH | Summer 2027 | 2026-12-07 | Not stated | [Apply](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003989) |
@@ -1593,7 +1589,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Obsidian Entertainment | Gameplay Engineer Intern | Irvine, CA | Summer 2027 | 2026-10-30 | Not stated | [Apply](https://obsidian.applytojob.com/apply/zxhj1ePGcR/Gameplay-Engineer-2027-Summer-Internship) |
 | Nintendo | Software Engineer Intern - Performance Tools | Redmond, WA | Summer 2027 | 2026-10-30 | Not stated | [Apply](https://careers.nintendo.com/?gh_jid=4473568009) |
 | Nintendo | Software Engineer Intern - Graphics | Redmond, WA | Summer 2027 | 2026-10-30 | Not stated | [Apply](https://careers.nintendo.com/?gh_jid=4473550009) |
-| Itron | Systems Engineer Intern | West Union, SC | Spring 2027 | 2026-10-30 | Not stated | [Apply](https://itron.wd5.myworkdayjobs.com/Early_Careers/job/United-States-of-America-South-Carolina-West-Union/Intern---Systems-Engineer--Spring-2027-_JR102789-1) |
 | Carnegie Mellon University | Full-Stack Software Development Intern | Pittsburgh, PA | Fall 2026 | 2026-10-30 | Not stated | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Full-Stack-Software-Development-Intern_2025287-2) |
 | Carnegie Mellon University | Agentic Development Intern | Pittsburgh, PA | Fall 2026 | 2026-10-30 | Not stated | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Agentic-Development-Intern_2025292-1) |
 | Carnegie Mellon University | Enabling Mission Capability at Scale Intern | Pittsburgh, PA | Summer 2027 | 2026-10-30 | Not stated | [Apply](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Mission-Capability-at-Scale-Intern---Summer-2027_2025300-1) |
@@ -1865,6 +1860,7 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | KLA Corporation | Software Engineering Intern - C++ - Unix | Milpitas, CA | Winter 2026 | 2026-09-22 | Not stated | [Apply](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1) |
 | KLA | Software Engineering Intern - C++ - Unix | Milpitas, CA | Winter 2026 | 2026-09-22 | Not stated | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325) |
 | Tyler Technologies | Software Development Intern - Summer 2027 | Plano, TX | Summer 2027 | 2026-09-21 | Not stated | [Apply](https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false) |
+| Tyler Technologies | Software Development Intern - Summer 2027 | Yarmouth, ME, Orono, ME, Falmouth, ME | Summer 2027 | 2026-09-21 | Not stated | [Apply](https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false) |
 | Macy's | Summer Internship - Technology | Johns Creek, GA | Summer 2027 | 2026-09-21 | Not stated | [Apply](https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/92293) |
 | Lazard | AI Engineer Intern | NYC | Summer 2027 | 2026-09-21 | Not stated | [Apply](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606) |
 | Skyworks | Software Engineer Intern | United States | — | 2026-09-21 | Not stated | [Apply](https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1431938900/?ats=successfactors) |
@@ -2061,7 +2057,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Hewlett Packard Enterprise | Software Engineer Intern | Andover, MA, Bloomington, MN, San Jose, CA +7 more | — | 2026-08-28 | Not stated | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Software-Engineer-Intern_1213625) |
 | Federal Home Loan Bank of Des Moines | Application Development Co-op | Des Moines, IA | — | 2026-08-28 | Not stated | [Apply](https://wd5.myworkdaysite.com/recruiting/vhr_fhlbdm/careers/job/Des-Moines/Application-Development-Co-Op_REQ00683) |
 | HP Inc. | Software and Engineering Intern - Imaging and Print | Corvallis, OR | Summer 2027 | 2026-08-28 | Not stated | [Apply](https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1) |
-| HP Inc. | Software and Engineering Intern - Imaging and Print | Corvallis, OR | Summer 2027 | 2026-08-28 | Not stated | [Apply](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142) |
 | Tesla | Software Engineer Intern - Vehicle Software - Summer 2027 | Palo Alto, CA | Summer 2027 | 2026-08-27 | Not stated | [Apply](https://www.tesla.com/careers/search/job/281097) |
 | Tesla | Automated Diagnostics Intern - Software Engineer | Palo Alto, CA | Winter 2027 | 2026-08-27 | Not stated | [Apply](https://www.tesla.com/careers/search/job/281623) |
 | Amazon | Software Development Engineer Intern - Annapurna Labs | Seattle, WA, Austin, TX, NYC +1 more | Fall 2026 | 2026-08-27 | Not stated | [Apply](https://amazon.jobs/en/jobs/10517567/software-development-engineer-intern-annapurna-labs-2027) |
