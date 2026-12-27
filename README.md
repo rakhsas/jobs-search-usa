@@ -1,7 +1,7 @@
 # US Software Engineering Internships
 
 **1374 open internships** you haven't applied to · **961 new** since the last check ·
-**151** posted in the last 7 days · **0** applied · data as of 2026-12-27
+**150** posted in the last 7 days · **0** applied · data as of 2026-12-27
 
 Refreshed every 6 hours by GitHub Actions (`.github/workflows/internships.yml`) from the
 community-maintained [SimplifyJobs internship list](https://github.com/SimplifyJobs/Summer2027-Internships): open listings, software engineering,
@@ -1138,7 +1138,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Sargent & Lundy | Software Engineer Intern - Summer 2027 | Chicago, IL | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889) |
 | Sargent & Lundy | AI & Automation Intern | Chicago, IL | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986) |
 | Sargent & Lundy | AI & Automation Intern | Wilmington, DE | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857) |
-| AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 | 2026-12-20 | Not stated | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 
 ## All open internships
 
