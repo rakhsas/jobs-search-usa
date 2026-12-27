@@ -1,7 +1,7 @@
 # US Software Engineering Internships
 
-**1372 open internships** you haven't applied to · **955 new** since the last check ·
-**146** posted in the last 7 days · **0** applied · data as of 2026-12-27
+**1374 open internships** you haven't applied to · **961 new** since the last check ·
+**151** posted in the last 7 days · **0** applied · data as of 2026-12-27
 
 Refreshed every 6 hours by GitHub Actions (`.github/workflows/internships.yml`) from the
 community-maintained [SimplifyJobs internship list](https://github.com/SimplifyJobs/Summer2027-Internships): open listings, software engineering,
@@ -11,13 +11,15 @@ located in the USA (or remote in the USA). New ones are also posted to Discord.
 fine). It moves to the Applied section and is never sent to Discord again.
 
 **Visa column** (as reported by the source): 1 sponsor a visa ·
-5 don't sponsor · 1 require US citizenship ·
+3 don't sponsor · 0 require US citizenship ·
 the rest don't say, so check the posting.
 
 ## New since the last check
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO | — | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
+| CLEAR | Engineering Intern | NYC | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://job-boards.greenhouse.io/clear/jobs/8501848) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
 | Cuyahoga Community College | Computer Science Intern | Parma, OH | — | 2026-12-26 | Not stated | [Apply](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
 | ACS Technologies | Software Engineer Intern | Florence, SC, South Carolina, Greenville, SC | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
@@ -52,6 +54,9 @@ the rest don't say, so check the posting.
 | MIT Lincoln Laboratory | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) |
 | MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op - Group | Lexington, MA | — | 2026-12-26 | Not stated | [Apply](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) |
 | Purdue University | Undergraduate Realtime Simulation Programmer Intern | West Lafayette, IN | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors) |
+| ENGIE | Application Integration Intern | Houston, TX | Winter 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) |
+| ENGIE | Application Development Intern - Grid Scale Renewables GIS | Houston, TX | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors) |
+| ENGIE | AI Governance & Agent Development Intern | Houston, TX | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) |
 | Miller Industries, LLC | Design Automation Development Intern | Fenton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors) |
@@ -461,6 +466,7 @@ the rest don't say, so check the posting.
 | OpenSesame | Software Engineer Intern | Remote in USA | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272) |
 | Veeva Systems | Software Engineer Intern | Pleasanton, CA | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply) |
 | Veeva Systems | Software Engineer Intern | Boston, MA | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply) |
+| ManTech | C++ Developer Intern | Lexington Park, MD | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67268) |
 | Staples | Full Stack Software Engineer Intern | Austin, TX | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145) |
 | IXL Learning | Software Engineer Intern | San Mateo, CA | Summer 2026 | 2026-11-25 | Not stated | [Apply](https://www.ixl.com/company/jobs?gh_jid=8963039002) |
 | SambaNova Systems | ML Infrastructure Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 | 2026-11-25 | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004) |
@@ -982,6 +988,8 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO | — | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
+| CLEAR | Engineering Intern | NYC | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://job-boards.greenhouse.io/clear/jobs/8501848) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
 | Cuyahoga Community College | Computer Science Intern | Parma, OH | — | 2026-12-26 | Not stated | [Apply](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
 | ACS Technologies | Software Engineer Intern | Florence, SC, South Carolina, Greenville, SC | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
@@ -1016,6 +1024,9 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | MIT Lincoln Laboratory | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) |
 | MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op - Group | Lexington, MA | — | 2026-12-26 | Not stated | [Apply](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) |
 | Purdue University | Undergraduate Realtime Simulation Programmer Intern | West Lafayette, IN | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors) |
+| ENGIE | Application Integration Intern | Houston, TX | Winter 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) |
+| ENGIE | Application Development Intern - Grid Scale Renewables GIS | Houston, TX | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors) |
+| ENGIE | AI Governance & Agent Development Intern | Houston, TX | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) |
 | Miller Industries, LLC | Design Automation Development Intern | Fenton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors) |
@@ -1133,6 +1144,8 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO | — | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
+| CLEAR | Engineering Intern | NYC | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://job-boards.greenhouse.io/clear/jobs/8501848) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
 | Cuyahoga Community College | Computer Science Intern | Parma, OH | — | 2026-12-26 | Not stated | [Apply](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
 | ACS Technologies | Software Engineer Intern | Florence, SC, South Carolina, Greenville, SC | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
@@ -1167,6 +1180,9 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | MIT Lincoln Laboratory | Summer Research Program Intern - Air Traffic Control Systems, Group | Lexington, MA | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) |
 | MIT Lincoln Laboratory | Student-Applied AI Engineer Co-op - Group | Lexington, MA | — | 2026-12-26 | Not stated | [Apply](https://careers.ll.mit.edu/job/Lexington-Co-Op,-Student-Applied-AI-Engineer-Group-11-80-MA-02420/1460668900/?ats=successfactors) |
 | Purdue University | Undergraduate Realtime Simulation Programmer Intern | West Lafayette, IN | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors) |
+| ENGIE | Application Integration Intern | Houston, TX | Winter 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) |
+| ENGIE | Application Development Intern - Grid Scale Renewables GIS | Houston, TX | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors) |
+| ENGIE | AI Governance & Agent Development Intern | Houston, TX | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) |
 | Miller Industries, LLC | Design Automation Development Intern | Fenton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors) |
@@ -1576,6 +1592,7 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | OpenSesame | Software Engineer Intern | Remote in USA | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272) |
 | Veeva Systems | Software Engineer Intern | Pleasanton, CA | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://jobs.lever.co/veeva/f277bc52-1dd6-4447-ac3b-a6127e625ec7/apply) |
 | Veeva Systems | Software Engineer Intern | Boston, MA | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2/apply) |
+| ManTech | C++ Developer Intern | Lexington Park, MD | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://mantech.avature.net/en_US/careers/JobDetail/67268) |
 | Staples | Full Stack Software Engineer Intern | Austin, TX | Summer 2027 | 2026-11-25 | Not stated | [Apply](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145) |
 | IXL Learning | Software Engineer Intern | San Mateo, CA | Summer 2026 | 2026-11-25 | Not stated | [Apply](https://www.ixl.com/company/jobs?gh_jid=8963039002) |
 | SambaNova Systems | ML Infrastructure Engineer Intern | Austin, TX, San Jose, CA | Summer 2026 | 2026-11-25 | Not stated | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271289004) |
@@ -2501,7 +2518,3 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Salesforce | Software Engineer Intern | Palo Alto, CA, Seattle, WA, Indianapolis, IN +5 more | Summer 2027 | 2026-05-07 | Not stated | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1) |
 | Salesforce | Software Engineer Intern | Palo Alto, CA, Seattle, WA, Indianapolis, IN +5 more | Summer 2027 | 2026-05-07 | Not stated | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771) |
 | Mechanize | Software Engineer Intern | SF | Summer 2026 | 2026-05-04 | Not stated | [Apply](https://www.mechanize.work/apply/software-engineer/?role=intern) |
-| Atomic Semi | Infrastructure Software Engineering Intern | San Francisco, CA, Austin, TX | Fall 2026 | 2026-05-01 | US citizens only | [Apply](https://jobs.ashbyhq.com/atomicsemi/867c67f7-20b5-4726-b9da-85a760d3851e) |
-| Rainmaker | Software Engineering Intern | El Segundo, CA | Summer 2026 | 2026-05-01 | Not stated | [Apply](https://jobs.lever.co/make-rain/b45f954e-19df-45b1-8748-c8ae442a2e8b) |
-| Axiomatic AI | Software Engineering Internship – Platform/DevOps | Boston, MA | Summer 2026 | 2026-05-01 | No sponsorship | [Apply](https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848128101) |
-| Axiomatic AI | Software Engineering Internship – AI/Agentic Systems | Boston, MA | Summer 2026 | 2026-05-01 | No sponsorship | [Apply](https://job-boards.eu.greenhouse.io/axiomaticai/jobs/4848121101) |
