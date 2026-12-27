@@ -1,7 +1,7 @@
 # US Software Engineering Internships
 
-**1367 open internships** you haven't applied to · **950 new** since the last check ·
-**143** posted in the last 7 days · **0** applied · data as of 2026-12-26
+**1372 open internships** you haven't applied to · **955 new** since the last check ·
+**146** posted in the last 7 days · **0** applied · data as of 2026-12-27
 
 Refreshed every 6 hours by GitHub Actions (`.github/workflows/internships.yml`) from the
 community-maintained [SimplifyJobs internship list](https://github.com/SimplifyJobs/Summer2027-Internships): open listings, software engineering,
@@ -18,6 +18,10 @@ the rest don't say, so check the posting.
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
+| Cuyahoga Community College | Computer Science Intern | Parma, OH | — | 2026-12-26 | Not stated | [Apply](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
+| ACS Technologies | Software Engineer Intern | Florence, SC, South Carolina, Greenville, SC | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
+| Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
 | MonoSol | Application Development Intern | Chicago, IL | — | 2026-12-26 | Not stated | [Apply](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) |
 | RevSpring | Software Co-op | Boston, MA | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) |
 | Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) |
@@ -410,6 +414,7 @@ the rest don't say, so check the posting.
 | Synopsys | Computational Mechanics & Meshing Intern | Sunnyvale, CA | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://synopsys.avature.net/careers/JobDetail/19909) |
 | Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | Podium | Software Engineer Intern | Lehi, UT | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
+| Spotlight | Software Development Intern | Kansas City, MO | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor) |
 | First PREMIER Bank | Software Development Intern | Sioux Falls, SD | — | 2026-12-02 | Not stated | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) |
 | General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ | — | 2026-12-02 | Not stated | [Apply](https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false) |
 | M&T Bank | Technology Intern | Buffalo, NY | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
@@ -977,6 +982,10 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
+| Cuyahoga Community College | Computer Science Intern | Parma, OH | — | 2026-12-26 | Not stated | [Apply](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
+| ACS Technologies | Software Engineer Intern | Florence, SC, South Carolina, Greenville, SC | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
+| Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
 | MonoSol | Application Development Intern | Chicago, IL | — | 2026-12-26 | Not stated | [Apply](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) |
 | RevSpring | Software Co-op | Boston, MA | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) |
 | Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) |
@@ -1119,12 +1128,15 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Sargent & Lundy | AI & Automation Intern | Chicago, IL | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986) |
 | Sargent & Lundy | AI & Automation Intern | Wilmington, DE | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857) |
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 | 2026-12-20 | Not stated | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
-| DwyerOmega | Applied AI Intern | Remote in USA | Summer 2027 | 2026-12-20 | Not stated | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) |
 
 ## All open internships
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
+| Cuyahoga Community College | Computer Science Intern | Parma, OH | — | 2026-12-26 | Not stated | [Apply](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c) |
+| ACS Technologies | Software Engineer Intern | Florence, SC, South Carolina, Greenville, SC | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3) |
+| Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812) |
 | MonoSol | Application Development Intern | Chicago, IL | — | 2026-12-26 | Not stated | [Apply](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e) |
 | RevSpring | Software Co-op | Boston, MA | — | 2026-12-26 | Not stated | [Apply](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d0798f66af0179905b7890010b&id=8a7885a8a1f5f45301a20a87aadf7526) |
 | Americo Financial Life and Annuity | Software Development Intern | Kansas City, MO | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) |
@@ -1517,6 +1529,7 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Synopsys | Computational Mechanics & Meshing Intern | Sunnyvale, CA | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://synopsys.avature.net/careers/JobDetail/19909) |
 | Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://www.tesla.com/careers/search/job/291767) |
 | Podium | Software Engineer Intern | Lehi, UT | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
+| Spotlight | Software Development Intern | Kansas City, MO | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor) |
 | First PREMIER Bank | Software Development Intern | Sioux Falls, SD | — | 2026-12-02 | Not stated | [Apply](https://firstpremier.wd503.myworkdayjobs.com/PREMIER_Careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1) |
 | General Dynamics Mission Systems | Engineer Intern | Scottsdale, AZ | — | 2026-12-02 | Not stated | [Apply](https://careers-gdms.icims.com/jobs/84936/job?mobile=true&needsRedirect=false) |
 | M&T Bank | Technology Intern | Buffalo, NY | Summer 2027 | 2026-12-02 | Not stated | [Apply](https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627) |
