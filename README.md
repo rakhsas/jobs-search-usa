@@ -1,7 +1,7 @@
 # US Software Engineering Internships
 
-**1374 open internships** you haven't applied to · **961 new** since the last check ·
-**150** posted in the last 7 days · **0** applied · data as of 2026-12-27
+**1376 open internships** you haven't applied to · **963 new** since the last check ·
+**144** posted in the last 7 days · **0** applied · data as of 2026-12-28
 
 Refreshed every 6 hours by GitHub Actions (`.github/workflows/internships.yml`) from the
 community-maintained [SimplifyJobs internship list](https://github.com/SimplifyJobs/Summer2027-Internships): open listings, software engineering,
@@ -18,6 +18,10 @@ the rest don't say, so check the posting.
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| Milwaukee Bucks | Digital Platforms Developer Intern | Milwaukee, WI | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
+| RouteOne | Software Engineer Intern - Java | Farmington Hills, MI | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1) |
+| RouteOne | Software Engineer Intern | Farmington Hills, MI | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
+| Boston Public Health Commission | AI Engineer Intern | Boston, MA | — | 2026-12-27 | Not stated | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
 | American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO | — | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
 | CLEAR | Engineering Intern | NYC | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://job-boards.greenhouse.io/clear/jobs/8501848) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
@@ -882,8 +886,6 @@ the rest don't say, so check the posting.
 | Keysight Technologies | Software Development Engineer Intern - 6G Digital Twin and Visualization Platform | Santa Rosa, CA | — | 2026-10-06 | Not stated | [Apply](https://jobs.keysight.com/jobs/54319?icims=1) |
 | Astera Labs | Applied AI Engineer Intern - Silicon Engineering | San Jose, CA | — | 2026-10-06 | Not stated | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) |
 | AeroVironment | Hypersonic RF Software Engineer Intern | Germantown, MD | Summer 2026 | 2026-10-06 | Not stated | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Germantown-MD/Hypersonic-RF-Software-Engineering-Intern_8993) |
-| ABB | AI Engineering ERP Intern | Cary, NC | Summer 2027 | 2026-10-06 | Not stated | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) |
-| ABB | AI Engineering Intern - Business Systems | Cary, NC | Summer 2027 | 2026-10-06 | Not stated | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) |
 | IDEMIA | Software Engineer Intern | Reston, VA | Summer 2027 | 2026-10-05 | Not stated | [Apply](https://uscareers-idemia.icims.com/jobs/8650/job?mobile=true&needsRedirect=false) |
 | Dayton Freight Lines | Business Intelligence Intern | Dayton, OH | — | 2026-10-05 | Not stated | [Apply](https://careers-daytonfreight.icims.com/jobs/18278/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Software Engineer Intern - CWL | Manassas, VA | Summer 2027 | 2026-10-05 | Not stated | [Apply](https://careers-gdms.icims.com/jobs/75346/job?mobile=true&needsRedirect=false) |
@@ -988,6 +990,10 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| Milwaukee Bucks | Digital Platforms Developer Intern | Milwaukee, WI | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
+| RouteOne | Software Engineer Intern - Java | Farmington Hills, MI | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1) |
+| RouteOne | Software Engineer Intern | Farmington Hills, MI | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
+| Boston Public Health Commission | AI Engineer Intern | Boston, MA | — | 2026-12-27 | Not stated | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
 | American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO | — | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
 | CLEAR | Engineering Intern | NYC | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://job-boards.greenhouse.io/clear/jobs/8501848) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
@@ -1128,21 +1134,15 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | PURIS | Software Engineer Intern | Minneapolis, MN | — | 2026-12-21 | Not stated | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
 | Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA, Pittsburgh, PA | — | 2026-12-21 | Not stated | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
 | Applied Research Associates | Computational Science Intern | Alexandria, VA | — | 2026-12-21 | Not stated | [Apply](https://recruiting.ultipro.com/APP1010ARAI/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=c27d8e27-8e18-47dc-a1a7-b25422f553fa) |
-| Copart | Software Engineer Intern | Dallas, TX | — | 2026-12-21 | Not stated | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR113335) |
-| State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA, Quincy, MA | Winter 2027, Summer 2027 | 2026-12-21 | Not stated | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) |
-| ASML | Algorithm Apps Engineer Intern | San Jose, CA | — | 2026-12-21 | Not stated | [Apply](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586) |
-| Centerfield | Software Engineer Intern | LA | — | 2026-12-21 | Not stated | [Apply](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb/application?embed=true) |
-| Booz Allen | Software Engineer Intern | McLean, VA | Summer 2028 | 2026-12-21 | Not stated | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712) |
-| NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA, United States | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589) |
-| Ruan | Application Development Intern | Des Moines, IA | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Apps-Dev-Intern---Summer-2027_2026-R124) |
-| Sargent & Lundy | Software Engineer Intern - Summer 2027 | Chicago, IL | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889) |
-| Sargent & Lundy | AI & Automation Intern | Chicago, IL | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986) |
-| Sargent & Lundy | AI & Automation Intern | Wilmington, DE | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857) |
 
 ## All open internships
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| Milwaukee Bucks | Digital Platforms Developer Intern | Milwaukee, WI | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38) |
+| RouteOne | Software Engineer Intern - Java | Farmington Hills, MI | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1) |
+| RouteOne | Software Engineer Intern | Farmington Hills, MI | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1) |
+| Boston Public Health Commission | AI Engineer Intern | Boston, MA | — | 2026-12-27 | Not stated | [Apply](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006) |
 | American Industrial Transport | Software Development & Quality Assurance Intern | St Charles, MO | — | 2026-12-27 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160) |
 | CLEAR | Engineering Intern | NYC | Summer 2027 | 2026-12-27 | Not stated | [Apply](https://job-boards.greenhouse.io/clear/jobs/8501848) |
 | Kentucky Personnel Cabinet | Team Kentucky Internship Program - Public Protection, Office of Information Technology | Frankfort, KY | Spring 2027 | 2026-12-26 | Not stated | [Apply](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet) |
@@ -2007,8 +2007,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Keysight Technologies | Software Development Engineer Intern - 6G Digital Twin and Visualization Platform | Santa Rosa, CA | — | 2026-10-06 | Not stated | [Apply](https://jobs.keysight.com/jobs/54319?icims=1) |
 | Astera Labs | Applied AI Engineer Intern - Silicon Engineering | San Jose, CA | — | 2026-10-06 | Not stated | [Apply](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4727602005) |
 | AeroVironment | Hypersonic RF Software Engineer Intern | Germantown, MD | Summer 2026 | 2026-10-06 | Not stated | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Germantown-MD/Hypersonic-RF-Software-Engineering-Intern_8993) |
-| ABB | AI Engineering ERP Intern | Cary, NC | Summer 2027 | 2026-10-06 | Not stated | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--ERP-Intern--Summer-2027_JR00048711) |
-| ABB | AI Engineering Intern - Business Systems | Cary, NC | Summer 2027 | 2026-10-06 | Not stated | [Apply](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) |
 | IDEMIA | Software Engineer Intern | Reston, VA | Summer 2027 | 2026-10-05 | Not stated | [Apply](https://uscareers-idemia.icims.com/jobs/8650/job?mobile=true&needsRedirect=false) |
 | Dayton Freight Lines | Business Intelligence Intern | Dayton, OH | — | 2026-10-05 | Not stated | [Apply](https://careers-daytonfreight.icims.com/jobs/18278/job?mobile=true&needsRedirect=false) |
 | General Dynamics Mission Systems | Software Engineer Intern - CWL | Manassas, VA | Summer 2027 | 2026-10-05 | Not stated | [Apply](https://careers-gdms.icims.com/jobs/75346/job?mobile=true&needsRedirect=false) |
