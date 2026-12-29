@@ -1,7 +1,7 @@
 # US Software Engineering Internships
 
-**1384 open internships** you haven't applied to · **972 new** since the last check ·
-**155** posted in the last 7 days · **0** applied · data as of 2026-12-28
+**1402 open internships** you haven't applied to · **990 new** since the last check ·
+**157** posted in the last 7 days · **0** applied · data as of 2026-12-29
 
 Refreshed every 6 hours by GitHub Actions (`.github/workflows/internships.yml`) from the
 community-maintained [SimplifyJobs internship list](https://github.com/SimplifyJobs/Summer2027-Internships): open listings, software engineering,
@@ -18,6 +18,26 @@ the rest don't say, so check the posting.
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| United States Steel | Software Engineer Intern | Pittsburgh, PA | — | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) |
+| United States Steel | IT / Software Intern | Fairfield, AL | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
+| Progress Rail | Software Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481) |
+| Progress Rail | AI Intern 3 - Student Support | La Grange, IL | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) |
+| Progress Rail | AI Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) |
+| Progress Rail | Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) |
+| BAE Systems | Technical 3 Intern | United States | Summer 2026, Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180) |
+| BAE Systems | Technical Intern 3 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154) |
+| BAE Systems | Technical Intern 4 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043) |
+| BAE Systems | Software Intern 2 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042) |
+| BAE Systems | Technical Intern 3 | Fort Wayne, IN | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764) |
+| BAE Systems | Technical Intern 3 | Durham, NC | — | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049) |
+| BAE Systems | Software Engineer 1 Intern | United States | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347) |
+| General Atomics | Undergraduate Intern - Technical | Tyngsborough, MA | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) |
+| General Atomics | Undergraduate Intern - Technical | United States | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636) |
+| General Atomics | Undergraduate Intern - Technical | Charlottesville, VA | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) |
+| Cologix | Data Center AI and Software Development Intern | Columbus, OH | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) |
+| Boston Children's Hospital | Software Engineer Intern | Boston, MA | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762) |
+| Boston Children's Hospital | Innovation Intern - COACH College Program | Boston, MA | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055) |
+| Codal | Full Stack Software Engineer Intern | Chicago, IL | Summer 2027 | 2026-12-28 | Not stated | [Apply](http://codal.jobs/?gh_jid=5520773008) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH | — | 2026-12-28 | Not stated | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH | — | 2026-12-28 | Not stated | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors) |
 | Boehringer Ingelheim | IT Advanced Applications Co-op - AI | Athens, GA | — | 2026-12-28 | Not stated | [Apply](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) |
@@ -121,7 +141,6 @@ the rest don't say, so check the posting.
 | IBM | AI Software Engineer Intern | San Jose, CA, Durham, NC, NYC +1 more | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214) |
 | IBM | Application Developer Intern - Oracle | Baton Rouge, LA | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095) |
-| IBM | Back End Developer Intern | Poughkeepsie, NY | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876) |
 | IBM | Software Developer Intern | Austin, TX, San Jose, CA, Durham, NC +1 more | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086) |
@@ -147,7 +166,6 @@ the rest don't say, so check the posting.
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
 | Nowadays | Product Engineer Intern | SF | Winter 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true) |
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
-| Viavi Solutions | Software Engineering Co-op | Bothell, WA | — | 2026-12-23 | Not stated | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
 | Adobe | GTM AI Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | Genentech | Intern - Multiple Teams | South SF | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079) |
 | Silna Health | AI Deployment Analyst Intern | NYC | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) |
@@ -163,6 +181,7 @@ the rest don't say, so check the posting.
 | Seagate Technology | Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling | United States | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors) |
 | Seagate Technology | AFM Software and Data Analytics Development Intern | United States | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) |
 | Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN, Fremont, CA, Shakopee, MN +3 more | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
+| Paylocity | Implementation Software Engineer Intern | Schaumburg, IL | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49510) |
 | Riddell | AI and Automation Intern | Irving, TX | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
 | Illinois Tool Works | Software Development Intern | Pennsylvania, Delaware, Washington, DC +14 more | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
@@ -172,7 +191,6 @@ the rest don't say, so check the posting.
 | Amentum | Software Engineer Intern | Huntsville, AL | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
 | Bloom Energy | System Test Engineering Software Intern | Fremont, CA | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
-| AMETEK | Artificial Intelligence Co-op | Rochester, NY | — | 2026-12-21 | Not stated | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
 | Element Biosciences | Software Development Intern | San Diego, CA | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |
 | PURIS | Software Engineer Intern | Minneapolis, MN | — | 2026-12-21 | Not stated | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
 | Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA, Pittsburgh, PA | — | 2026-12-21 | Not stated | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
@@ -190,12 +208,12 @@ the rest don't say, so check the posting.
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 | 2026-12-20 | Not stated | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | DwyerOmega | Applied AI Intern | Remote in USA | Summer 2027 | 2026-12-20 | Not stated | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) |
 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | Spring 2027 | 2026-12-19 | Not stated | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
+| Paylocity | Implementation Software Engineer Intern | Pittsford, NY | Summer 2027 | 2026-12-19 | Not stated | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634) |
 | SetPoint Medical | Software/Firmware Engineer Intern/Co-op | Valencia, Santa Clarita, CA | Summer 2027 | 2026-12-19 | Not stated | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318) |
 | Uber | Software Engineer Intern | Seattle, WA, SF, Sunnyvale, CA | — | 2026-12-19 | Not stated | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) |
 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | NYC | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA, Bellevue, WA | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) |
@@ -409,6 +427,7 @@ the rest don't say, so check the posting.
 | Amazon | Software Engineer Intern | SF | Winter 2027 | 2026-12-04 | Not stated | [Apply](https://amazon.jobs/en/jobs/10621262/software-engineering-intern) |
 | Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 | 2026-12-04 | Not stated | [Apply](https://www.tesla.com/careers/search/job/292179) |
 | Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | Summer 2027 | 2026-12-04 | Not stated | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
+| Paylocity | Machine Learning Engineer Intern | Rochester, NY | — | 2026-12-04 | Not stated | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853) |
 | Auburn University | Student Web Assistant Intern | Auburn, AL | — | 2026-12-04 | Not stated | [Apply](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) |
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 | 2026-12-04 | Not stated | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) |
 | Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | Summer 2027 | 2026-12-04 | Not stated | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
@@ -571,7 +590,6 @@ the rest don't say, so check the posting.
 | Ford Motor Company | Vehicle Access System Engineering Intern - Advanced EV | Allen Park, MI | — | 2026-11-19 | Not stated | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74636) |
 | Meta | Research Scientist Intern - AI Agents for Autonomous Laboratories | Redmond, WA | — | 2026-11-19 | Not stated | [Apply](https://www.metacareers.com/jobs/29481973694788756) |
 | Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL, Huntsville, AL | Summer 2027 | 2026-11-19 | Not stated | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620) |
-| Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL, Huntsville, AL | Summer 2027 | 2026-11-19 | Not stated | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621) |
 | ENFOS | Software Engineer Intern | Durham, NC, Chicago, IL | Summer 2027 | 2026-11-19 | Not stated | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4469165009) |
 | Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA | — | 2026-11-19 | Not stated | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) |
 | Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA | — | 2026-11-19 | Not stated | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) |
@@ -584,7 +602,6 @@ the rest don't say, so check the posting.
 | Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 | 2026-11-18 | Not stated | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007) |
 | Kira Learning | Software Engineer Intern | SF | Winter 2027 | 2026-11-18 | Not stated | [Apply](https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe/application?embed=true) |
 | Delta Dental | Application Development Intern | Okemos, MI | — | 2026-11-18 | Not stated | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Application-Development_JR101534) |
-| State Street | Agentic AI Engineer Intern | Quincy, MA, Burlington, MA | Winter 2027, Summer 2027 | 2026-11-18 | Not stated | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) |
 | State Street | Software Engineer Intern | Boston, MA | Winter 2027, Summer 2027 | 2026-11-18 | Not stated | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) |
 | State Street | Software Engineer Intern | Boston, MA | Winter 2027, Summer 2027 | 2026-11-18 | Not stated | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) |
 | The Aerospace Corporation | Software Tools and Assurance Intern | El Segundo, CA | — | 2026-11-18 | Not stated | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) |
@@ -685,6 +702,7 @@ the rest don't say, so check the posting.
 | Tinder | iOS Engineer Intern | Palo Alto, CA, LA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef/apply) |
 | Tinder | Android Engineer Intern | LA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d/apply) |
 | Tinder | Backend Engineer Intern | Palo Alto, CA, LA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply) |
+| iCIMS | Software Engineer Intern | Holmdel, NJ | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq) |
 | ASM International | Product Intelligence Engineering Intern - AI/ML | Phoenix, AZ | — | 2026-11-06 | Not stated | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5029228101) |
 | Zoox | Software Engineer Intern - Software Systems | Foster City, CA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply) |
 | Zoox | Software Engineer Intern - Software Platforms & Product | Foster City, CA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520/apply) |
@@ -854,7 +872,6 @@ the rest don't say, so check the posting.
 | KLA | AI/ML Software Engineer Intern | Ann Arbor, MI | — | 2026-10-12 | Not stated | [Apply](https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1) |
 | KLA | AI/ML Software Engineer Intern | Ann Arbor, MI | — | 2026-10-12 | Not stated | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701) |
 | Prologis | IT Customer Experience Technologies Intern | Denver, CO | Summer 2026 | 2026-10-12 | Not stated | [Apply](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829) |
-| Schweitzer Engineering Laboratories | Software Engineer Intern | Boise, ID | — | 2026-10-12 | Not stated | [Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Software-Engineer-Intern_2026-22958) |
 | DocuSign | Software Engineer Intern | Seattle, WA | — | 2026-10-10 | Not stated | [Apply](https://careers.docusign.com/jobs/30499?icims=1) |
 | DocuSign | Software Engineer Intern | Seattle, WA | — | 2026-10-09 | Not stated | [Apply](https://careers.docusign.com/jobs/30513?icims=1) |
 | DocuSign | Software Engineer Intern | Chicago, IL | — | 2026-10-09 | Not stated | [Apply](https://careers.docusign.com/jobs/30497?icims=1) |
@@ -906,6 +923,7 @@ the rest don't say, so check the posting.
 | Hewlett Packard Enterprise | Systems Software Engineer Intern | Bloomington, MN | — | 2026-10-05 | Not stated | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Systems-Software-Engineer-Intern_1213401) |
 | Keysight Technologies | R&D Software Engineering Intern | Atlanta, GA | Winter 2026 | 2026-10-03 | Not stated | [Apply](https://jobs.keysight.com/jobs/54388?icims=1) |
 | Affirm | Software Engineer Intern - Summer 2027 | SF | Summer 2027 | 2026-10-02 | Not stated | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
+| Paylocity | Software Engineer Intern - AI Labs | Pittsford, NY | Summer 2027 | 2026-10-02 | Not stated | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121) |
 | The Imagine Group | Software Development Intern | Shakopee, MN | Summer 2027 | 2026-10-02 | Not stated | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4510538) |
 | Vanguard | College to Corporate IT Intern - Application Development | Malvern, PA | Summer 2027 | 2026-10-02 | Not stated | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Application-Development--PA-_182757) |
 | Vanguard | IT Intern Application Development | Charlotte, NC | Summer 2027 | 2026-10-02 | Not stated | [Apply](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship-Application-Development--NC-_182781) |
@@ -947,7 +965,6 @@ the rest don't say, so check the posting.
 | Lynco Products | Front End Developer Intern | Milan, IL | Spring 2027, Summer 2027 | 2026-09-14 | Not stated | [Apply](https://www.paycomonline.net/v4/ats/web.php/portal/979b5f715f14afb063c25e93d8751237/jobs/149460) |
 | SK hynix | Software Engineer Intern | San Jose, CA | Winter 2027 | 2026-09-10 | Not stated | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009) |
 | Saronic | Enterprise Technology Intern - AI and Automation | Austin, TX | Spring 2027, Summer 2027 | 2026-09-09 | Not stated | [Apply](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1/application?embed=true) |
-| Entegris | IT Digital Operations & Supply Chain Data Co-op | Round Rock, TX | Spring 2027 | 2026-09-09 | Not stated | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Round-Rock-TX/IT-Digital-Ops---Supply-Chain-Data-Co-Op_REQ-14413) |
 | TruStage | Information Technology Development and Infrastructure Intern | Madison, WI | Summer 2027 | 2026-09-09 | Not stated | [Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155) |
 | Hex Technologies | Product Engineer Intern | SF | Summer 2026 | 2026-09-09 | Not stated | [Apply](https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30/application?embed=true) |
 | TTM Technologies | Software Engineer Intern | Farmingdale, NY | Summer 2027 | 2026-09-09 | Not stated | [Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948) |
@@ -955,6 +972,7 @@ the rest don't say, so check the posting.
 | Publicis Groupe | Software Engineer Intern | Chicago, IL | Summer 2027 | 2026-09-08 | Not stated | [Apply](https://publicisgroupe.jibeapply.com/jobs/173032?icims=1) |
 | Publicis Groupe | Software Engineer Intern | Irving, TX | Summer 2027 | 2026-09-08 | Not stated | [Apply](https://publicisgroupe.jibeapply.com/jobs/173034?icims=1) |
 | Peraton | Software Engineer Intern | Blacksburg, VA, Herndon, VA | Summer 2027 | 2026-09-08 | Not stated | [Apply](https://peraton.jibeapply.com/jobs/169665?icims=1) |
+| SWBC | Software Engineer Intern | San Antonio, TX | — | 2026-09-08 | Not stated | [Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Software-Engineering-Intern_R0015482) |
 | Powertown | Forward Deployed Engineer Intern | Boston, MA | — | 2026-09-05 | Not stated | [Apply](https://jobs.ashbyhq.com/powertown/642bc3ac-1d1f-400a-975e-a80e745f277b/application?embed=true) |
 | Powertown | Machine Learning Engineer Intern | Boston, MA | — | 2026-09-05 | Not stated | [Apply](https://jobs.ashbyhq.com/powertown/754a7189-5505-459d-a7d3-dda2e0eaf38b/application?embed=true) |
 | Ernst & Young | Vector Capitalization Intern - Multiple Teams | Houston, TX, Dallas, TX, Atlanta, GA | Summer 2027 | 2026-09-04 | Not stated | [Apply](https://eyglobal.yello.co/jobs/LBmQQDFgzrEW53QwXVMXLw?job_board_id=c1riT--B2O-KySgYWsZO1Q) |
@@ -999,6 +1017,26 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| United States Steel | Software Engineer Intern | Pittsburgh, PA | — | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) |
+| United States Steel | IT / Software Intern | Fairfield, AL | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
+| Progress Rail | Software Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481) |
+| Progress Rail | AI Intern 3 - Student Support | La Grange, IL | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) |
+| Progress Rail | AI Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) |
+| Progress Rail | Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) |
+| BAE Systems | Technical 3 Intern | United States | Summer 2026, Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180) |
+| BAE Systems | Technical Intern 3 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154) |
+| BAE Systems | Technical Intern 4 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043) |
+| BAE Systems | Software Intern 2 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042) |
+| BAE Systems | Technical Intern 3 | Fort Wayne, IN | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764) |
+| BAE Systems | Technical Intern 3 | Durham, NC | — | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049) |
+| BAE Systems | Software Engineer 1 Intern | United States | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347) |
+| General Atomics | Undergraduate Intern - Technical | Tyngsborough, MA | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) |
+| General Atomics | Undergraduate Intern - Technical | United States | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636) |
+| General Atomics | Undergraduate Intern - Technical | Charlottesville, VA | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) |
+| Cologix | Data Center AI and Software Development Intern | Columbus, OH | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) |
+| Boston Children's Hospital | Software Engineer Intern | Boston, MA | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762) |
+| Boston Children's Hospital | Innovation Intern - COACH College Program | Boston, MA | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055) |
+| Codal | Full Stack Software Engineer Intern | Chicago, IL | Summer 2027 | 2026-12-28 | Not stated | [Apply](http://codal.jobs/?gh_jid=5520773008) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH | — | 2026-12-28 | Not stated | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH | — | 2026-12-28 | Not stated | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors) |
 | Boehringer Ingelheim | IT Advanced Applications Co-op - AI | Athens, GA | — | 2026-12-28 | Not stated | [Apply](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) |
@@ -1102,7 +1140,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | IBM | AI Software Engineer Intern | San Jose, CA, Durham, NC, NYC +1 more | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214) |
 | IBM | Application Developer Intern - Oracle | Baton Rouge, LA | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095) |
-| IBM | Back End Developer Intern | Poughkeepsie, NY | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876) |
 | IBM | Software Developer Intern | Austin, TX, San Jose, CA, Durham, NC +1 more | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086) |
@@ -1128,7 +1165,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
 | Nowadays | Product Engineer Intern | SF | Winter 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true) |
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
-| Viavi Solutions | Software Engineering Co-op | Bothell, WA | — | 2026-12-23 | Not stated | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
 | Adobe | GTM AI Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | Genentech | Intern - Multiple Teams | South SF | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079) |
 | Silna Health | AI Deployment Analyst Intern | NYC | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) |
@@ -1138,27 +1174,31 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Savannah River National Laboratory | Global Security Software Engineer ASPIRE Undergraduate Intern | Aiken, SC | — | 2026-12-22 | Not stated | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2274) |
 | Illinois Tool Works | Software Development Intern | Florida | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://careers.itw.com/global/en/job/JR11781) |
 | Bosch Home Comfort | Software Engineer Intern - Agentic AI Platform | Sunnyvale, CA | — | 2026-12-22 | Not stated | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000168532854) |
-| Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://www.tesla.com/careers/search/job/293543) |
-| Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors) |
-| Rolls-Royce Motorcars | Quality Systems Apex Co-op | Spartanburg, SC | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://jobs.bmwgroup.com/job/Spartanburg-Quality-Systems-Apex-Co-Op-(Summer-2027)-Sout/1464099533/?ats=successfactors) |
-| Seagate Technology | Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling | United States | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors) |
-| Seagate Technology | AFM Software and Data Analytics Development Intern | United States | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) |
-| Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN, Fremont, CA, Shakopee, MN +3 more | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
-| Riddell | AI and Automation Intern | Irving, TX | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
-| Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
-| Illinois Tool Works | Software Development Intern | Pennsylvania, Delaware, Washington, DC +14 more | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
-| AeroVironment | Software Engineer Intern | Simi Valley, CA | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620) |
-| Faith Technologies | AI Engineer Intern | Menasha, WI | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/AI-Engineer-Intern--Summer-2027_R13516) |
-| Faith Technologies | Digital Analyst Intern | Menasha, WI | — | 2026-12-22 | Not stated | [Apply](https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Digital-Analyst-Intern_R13511-1) |
-| Amentum | Software Engineer Intern | Huntsville, AL | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
-| Bloom Energy | System Test Engineering Software Intern | Fremont, CA | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
-| Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
-| AMETEK | Artificial Intelligence Co-op | Rochester, NY | — | 2026-12-21 | Not stated | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
 
 ## All open internships
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| United States Steel | Software Engineer Intern | Pittsburgh, PA | — | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3388655) |
+| United States Steel | IT / Software Intern | Fairfield, AL | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25307&siteid=5238&PageType=JobDetails&jobid=3393474) |
+| Progress Rail | Software Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771481) |
+| Progress Rail | AI Intern 3 - Student Support | La Grange, IL | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771478) |
+| Progress Rail | AI Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772252) |
+| Progress Rail | Intern 3 - Student Support | Southlake, TX | — | 2026-12-29 | Not stated | [Apply](https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323) |
+| BAE Systems | Technical 3 Intern | United States | Summer 2026, Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180) |
+| BAE Systems | Technical Intern 3 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154) |
+| BAE Systems | Technical Intern 4 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043) |
+| BAE Systems | Software Intern 2 | Manchester, NH, Nashua, NH, Hudson, NH +1 more | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042) |
+| BAE Systems | Technical Intern 3 | Fort Wayne, IN | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764) |
+| BAE Systems | Technical Intern 3 | Durham, NC | — | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=307049) |
+| BAE Systems | Software Engineer 1 Intern | United States | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347) |
+| General Atomics | Undergraduate Intern - Technical | Tyngsborough, MA | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048) |
+| General Atomics | Undergraduate Intern - Technical | United States | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636) |
+| General Atomics | Undergraduate Intern - Technical | Charlottesville, VA | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938) |
+| Cologix | Data Center AI and Software Development Intern | Columbus, OH | Summer 2027 | 2026-12-29 | Not stated | [Apply](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) |
+| Boston Children's Hospital | Software Engineer Intern | Boston, MA | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762) |
+| Boston Children's Hospital | Innovation Intern - COACH College Program | Boston, MA | Summer 2027 | 2026-12-28 | Not stated | [Apply](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055) |
+| Codal | Full Stack Software Engineer Intern | Chicago, IL | Summer 2027 | 2026-12-28 | Not stated | [Apply](http://codal.jobs/?gh_jid=5520773008) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH | — | 2026-12-28 | Not stated | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235800/?ats=successfactors) |
 | Murata Americas | Test Engineering Software Development Intern | Nashua, NH | — | 2026-12-28 | Not stated | [Apply](https://jobs.murata.com/pSemi/job/Nashua-Intern,-Test-Engineering-Software-Development-NH-03060/1459235500/?ats=successfactors) |
 | Boehringer Ingelheim | IT Advanced Applications Co-op - AI | Athens, GA | — | 2026-12-28 | Not stated | [Apply](https://jobs.boehringer-ingelheim.com/job/Athens,-GA-Co-op-IT-Advanced-Applications,-AI-2-roles-Unit/1436452133/?ats=successfactors) |
@@ -1262,7 +1302,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | IBM | AI Software Engineer Intern | San Jose, CA, Durham, NC, NYC +1 more | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214) |
 | IBM | Application Developer Intern - Oracle | Baton Rouge, LA | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137095) |
-| IBM | Back End Developer Intern | Poughkeepsie, NY | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876) |
 | IBM | Software Developer Intern | Austin, TX, San Jose, CA, Durham, NC +1 more | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137106) |
 | IBM | Back End Developer Intern | Poughkeepsie, NY | — | 2026-12-25 | Not stated | [Apply](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137086) |
@@ -1288,7 +1327,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.smartrecruiters.com/Veolia/744000168774989) |
 | Nowadays | Product Engineer Intern | SF | Winter 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true) |
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1) |
-| Viavi Solutions | Software Engineering Co-op | Bothell, WA | — | 2026-12-23 | Not stated | [Apply](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457) |
 | Adobe | GTM AI Engineer Intern | San Jose, CA | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509) |
 | Genentech | Intern - Multiple Teams | South SF | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079) |
 | Silna Health | AI Deployment Analyst Intern | NYC | Summer 2027 | 2026-12-23 | Not stated | [Apply](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) |
@@ -1304,6 +1342,7 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Seagate Technology | Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling | United States | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors) |
 | Seagate Technology | AFM Software and Data Analytics Development Intern | United States | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors) |
 | Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN, Fremont, CA, Shakopee, MN +3 more | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) |
+| Paylocity | Implementation Software Engineer Intern | Schaumburg, IL | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49510) |
 | Riddell | AI and Automation Intern | Irving, TX | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081) |
 | Genentech | Bioanalytical Sciences Intern - RBIO Project Management & AI Operations | South SF | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1) |
 | Illinois Tool Works | Software Development Intern | Pennsylvania, Delaware, Washington, DC +14 more | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://itw.wd5.myworkdayjobs.com/external/job/Remote-FL---Job-Posting-Location-Only/Software-Development-Intern--Summer-2027_JR11781) |
@@ -1313,7 +1352,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Amentum | Software Engineer Intern | Huntsville, AL | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) |
 | Bloom Energy | System Test Engineering Software Intern | Fremont, CA | Summer 2027 | 2026-12-22 | Not stated | [Apply](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946) |
 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://myjobs.adp.com/bessemer/job/5001244571500) |
-| AMETEK | Artificial Intelligence Co-op | Rochester, NY | — | 2026-12-21 | Not stated | [Apply](https://jobs.ametek.com/job/Rochester-Artificial-Intelligence-(AI)-Co-Op-NY-14605/1460518300/?ats=successfactors) |
 | Element Biosciences | Software Development Intern | San Diego, CA | Summer 2027 | 2026-12-21 | Not stated | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) |
 | PURIS | Software Engineer Intern | Minneapolis, MN | — | 2026-12-21 | Not stated | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029) |
 | Motional | 2027 Engineer Intern - Infrastructure, Onboard Operating System | Boston, MA, Pittsburgh, PA | — | 2026-12-21 | Not stated | [Apply](https://motional.com/open-positions/?gh_jid=8240616003#/8240616003) |
@@ -1331,12 +1369,12 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | Summer 2027 | 2026-12-20 | Not stated | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) |
 | DwyerOmega | Applied AI Intern | Remote in USA | Summer 2027 | 2026-12-20 | Not stated | [Apply](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) |
 | Exowatt | Physical Systems & AI Intern - Austin | Austin, TX, Miami, FL | Spring 2027 | 2026-12-19 | Not stated | [Apply](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) |
+| Paylocity | Implementation Software Engineer Intern | Pittsford, NY | Summer 2027 | 2026-12-19 | Not stated | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/49634) |
 | SetPoint Medical | Software/Firmware Engineer Intern/Co-op | Valencia, Santa Clarita, CA | Summer 2027 | 2026-12-19 | Not stated | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318) |
 | Uber | Software Engineer Intern | Seattle, WA, SF, Sunnyvale, CA | — | 2026-12-19 | Not stated | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) |
 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) |
-| Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | NYC | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) |
 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA, Bellevue, WA | Summer 2027 | 2026-12-18 | Not stated | [Apply](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) |
@@ -1550,6 +1588,7 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Amazon | Software Engineer Intern | SF | Winter 2027 | 2026-12-04 | Not stated | [Apply](https://amazon.jobs/en/jobs/10621262/software-engineering-intern) |
 | Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 | 2026-12-04 | Not stated | [Apply](https://www.tesla.com/careers/search/job/292179) |
 | Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, MN | Summer 2027 | 2026-12-04 | Not stated | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) |
+| Paylocity | Machine Learning Engineer Intern | Rochester, NY | — | 2026-12-04 | Not stated | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47853) |
 | Auburn University | Student Web Assistant Intern | Auburn, AL | — | 2026-12-04 | Not stated | [Apply](https://jobs.auburn.edu/jobs/12896?icims=1&lang=en-us) |
 | Ralliant | Software Engineer Intern | Beaverton, OR | Summer 2027 | 2026-12-04 | Not stated | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383) |
 | Integration Innovation (i3) | Software Engineering Intern | Huntsville, AL | Summer 2027 | 2026-12-04 | Not stated | [Apply](https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us) |
@@ -1712,7 +1751,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Ford Motor Company | Vehicle Access System Engineering Intern - Advanced EV | Allen Park, MI | — | 2026-11-19 | Not stated | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74636) |
 | Meta | Research Scientist Intern - AI Agents for Autonomous Laboratories | Redmond, WA | — | 2026-11-19 | Not stated | [Apply](https://www.metacareers.com/jobs/29481973694788756) |
 | Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL, Huntsville, AL | Summer 2027 | 2026-11-19 | Not stated | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286620) |
-| Vertiv | AI Intern | Westerville, OH, Fort Lauderdale, FL, Huntsville, AL | Summer 2027 | 2026-11-19 | Not stated | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20286621) |
 | ENFOS | Software Engineer Intern | Durham, NC, Chicago, IL | Summer 2027 | 2026-11-19 | Not stated | [Apply](https://job-boards.greenhouse.io/enfos/jobs/4469165009) |
 | Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA | — | 2026-11-19 | Not stated | [Apply](https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254) |
 | Cadence Design Systems | Software Engineer Intern - Circuit Simulation infrastructure | San Jose, CA | — | 2026-11-19 | Not stated | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) |
@@ -1725,7 +1763,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Anduril | Business Systems Engineer Intern | Costa Mesa, CA | Summer 2027 | 2026-11-18 | Not stated | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007) |
 | Kira Learning | Software Engineer Intern | SF | Winter 2027 | 2026-11-18 | Not stated | [Apply](https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe/application?embed=true) |
 | Delta Dental | Application Development Intern | Okemos, MI | — | 2026-11-18 | Not stated | [Apply](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship--Application-Development_JR101534) |
-| State Street | Agentic AI Engineer Intern | Quincy, MA, Burlington, MA | Winter 2027, Summer 2027 | 2026-11-18 | Not stated | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) |
 | State Street | Software Engineer Intern | Boston, MA | Winter 2027, Summer 2027 | 2026-11-18 | Not stated | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272) |
 | State Street | Software Engineer Intern | Boston, MA | Winter 2027, Summer 2027 | 2026-11-18 | Not stated | [Apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1) |
 | The Aerospace Corporation | Software Tools and Assurance Intern | El Segundo, CA | — | 2026-11-18 | Not stated | [Apply](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Grad-Intern_R017260) |
@@ -1826,6 +1863,7 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Tinder | iOS Engineer Intern | Palo Alto, CA, LA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef/apply) |
 | Tinder | Android Engineer Intern | LA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d/apply) |
 | Tinder | Backend Engineer Intern | Palo Alto, CA, LA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply) |
+| iCIMS | Software Engineer Intern | Holmdel, NJ | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://icims.pinpointhq.com/en/postings/e4ed33cf-6838-4be4-89e5-03c32a81f34b?ats=pinpointhq) |
 | ASM International | Product Intelligence Engineering Intern - AI/ML | Phoenix, AZ | — | 2026-11-06 | Not stated | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5029228101) |
 | Zoox | Software Engineer Intern - Software Systems | Foster City, CA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply) |
 | Zoox | Software Engineer Intern - Software Platforms & Product | Foster City, CA | Summer 2027 | 2026-11-06 | Not stated | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520/apply) |
@@ -1995,7 +2033,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | KLA | AI/ML Software Engineer Intern | Ann Arbor, MI | — | 2026-10-12 | Not stated | [Apply](https://kla.wd1.myworkdayjobs.com/search/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701-1) |
 | KLA | AI/ML Software Engineer Intern | Ann Arbor, MI | — | 2026-10-12 | Not stated | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701) |
 | Prologis | IT Customer Experience Technologies Intern | Denver, CO | Summer 2026 | 2026-10-12 | Not stated | [Apply](https://prologis.wd5.myworkdayjobs.com/Prologis_External_Careers/job/Denver-Colorado/IT-Customer-Experience-Technologies-Intern_R6829) |
-| Schweitzer Engineering Laboratories | Software Engineer Intern | Boise, ID | — | 2026-10-12 | Not stated | [Apply](https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Software-Engineer-Intern_2026-22958) |
 | DocuSign | Software Engineer Intern | Seattle, WA | — | 2026-10-10 | Not stated | [Apply](https://careers.docusign.com/jobs/30499?icims=1) |
 | DocuSign | Software Engineer Intern | Seattle, WA | — | 2026-10-09 | Not stated | [Apply](https://careers.docusign.com/jobs/30513?icims=1) |
 | DocuSign | Software Engineer Intern | Chicago, IL | — | 2026-10-09 | Not stated | [Apply](https://careers.docusign.com/jobs/30497?icims=1) |
@@ -2047,6 +2084,7 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Hewlett Packard Enterprise | Systems Software Engineer Intern | Bloomington, MN | — | 2026-10-05 | Not stated | [Apply](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Systems-Software-Engineer-Intern_1213401) |
 | Keysight Technologies | R&D Software Engineering Intern | Atlanta, GA | Winter 2026 | 2026-10-03 | Not stated | [Apply](https://jobs.keysight.com/jobs/54388?icims=1) |
 | Affirm | Software Engineer Intern - Summer 2027 | SF | Summer 2027 | 2026-10-02 | Not stated | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8011590003) |
+| Paylocity | Software Engineer Intern - AI Labs | Pittsford, NY | Summer 2027 | 2026-10-02 | Not stated | [Apply](https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/48121) |
 | ShopBack | Software Engineer Intern | NYC | Winter 2026 | 2026-10-02 | Not stated | [Apply](https://jobs.lever.co/shopback-2/e5f5e276-e7f7-43e0-a224-5259d242fe98/apply) |
 | ShopBack | Software Engineer Intern | SF | Winter 2026 | 2026-10-02 | Not stated | [Apply](https://jobs.lever.co/shopback-2/640ac3fb-dae5-4738-95b9-9cb80cc7ad15/apply) |
 | Range | Software Engineer Intern | McLean, VA | Summer 2026 | 2026-10-02 | Not stated | [Apply](https://jobs.ashbyhq.com/range/5fe3697d-b5b3-4772-9de4-1551cb726718/application?embed=true) |
@@ -2221,7 +2259,6 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Auto-Owners Insurance | IT Document Automation Developer Intern | Lansing, MI | Summer 2027 | 2026-09-09 | Not stated | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471) |
 | Auto-Owners Insurance | Intelligent Automation Developer Intern | Lansing, MI | Summer 2027 | 2026-09-09 | Not stated | [Apply](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Intelligent-Automation-Developer-Internship---Summer-2027_R_14474) |
 | Graco | AI Engineer Intern | Dayton, MN | Winter 2026 | 2026-09-09 | Not stated | [Apply](https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Dayton-Minnesota-USA-French-Lake/AI-intern_R0023512) |
-| Entegris | IT Digital Operations & Supply Chain Data Co-op | Round Rock, TX | Spring 2027 | 2026-09-09 | Not stated | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Round-Rock-TX/IT-Digital-Ops---Supply-Chain-Data-Co-Op_REQ-14413) |
 | TruStage | Information Technology Development and Infrastructure Intern | Madison, WI | Summer 2027 | 2026-09-09 | Not stated | [Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155) |
 | Hex Technologies | Product Engineer Intern | SF | Summer 2026 | 2026-09-09 | Not stated | [Apply](https://jobs.ashbyhq.com/hex/45022740-b0ca-4a54-a98b-b90f9b4a9a30/application?embed=true) |
 | TTM Technologies | Software Engineer Intern | Farmingdale, NY | Summer 2027 | 2026-09-09 | Not stated | [Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Farmingdale-NY/Software-Engineering-Internship_R17948) |
@@ -2246,6 +2283,7 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | SWBC | Software Engineer Intern | San Antonio, TX | Winter 2026 | 2026-09-08 | Not stated | [Apply](https://swbc.wd1.myworkdayjobs.com/swbccareers/job/San-Antonio-TX/Software-Engineering-Intern_R0015482-2) |
 | RTX | Software Engineer Co-op | Cedar Rapids, IA | Summer 2027, Fall 2027 | 2026-09-08 | Not stated | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-182--1100-Cimmie-Ave-Ne--BLDG-182/Software-Engineer-Co-op--Summer-Fall-2027----Onsite_01871347) |
 | Baird | IT AI & Automation Intern | Milwaukee, WI | Summer 2027 | 2026-09-08 | Not stated | [Apply](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---IT-Operations-Automation---AI--Year-Round-_R2026986-1) |
+| SWBC | Software Engineer Intern | San Antonio, TX | — | 2026-09-08 | Not stated | [Apply](https://swbc.wd1.myworkdayjobs.com/swivel/job/San-Antonio-TX/Software-Engineering-Intern_R0015482) |
 | Fab2 | Rust Software Engineer Intern - Chip Design Tools - Multiple Teams | SF, Austin, TX | Summer 2026 | 2026-09-05 | Not stated | [Apply](https://jobs.ashbyhq.com/fab2/2b0ab443-c7d8-4547-9766-111747f0b361/application?embed=true) |
 | Fab2 | Software Engineer Intern | SF, Austin, TX | Summer 2026 | 2026-09-05 | Not stated | [Apply](https://jobs.ashbyhq.com/fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0/application?embed=true) |
 | Powertown | Forward Deployed Engineer Intern | Boston, MA | — | 2026-09-05 | Not stated | [Apply](https://jobs.ashbyhq.com/powertown/642bc3ac-1d1f-400a-975e-a80e745f277b/application?embed=true) |
