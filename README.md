@@ -1,7 +1,7 @@
 # US Software Engineering Internships
 
-**1370 open internships** you haven't applied to · **966 new** since the last check ·
-**129** posted in the last 7 days · **0** applied · data as of 2027-01-01
+**1373 open internships** you haven't applied to · **969 new** since the last check ·
+**119** posted in the last 7 days · **0** applied · data as of 2027-01-02
 
 Refreshed every 6 hours by GitHub Actions (`.github/workflows/internships.yml`) from the
 community-maintained [SimplifyJobs internship list](https://github.com/SimplifyJobs/Summer2027-Internships): open listings, software engineering,
@@ -18,8 +18,11 @@ the rest don't say, so check the posting.
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| WingSwept | Full Stack Web Developer Intern | Garner, NC | Spring 2027 | 2027-01-02 | Not stated | [Apply](https://wingswept.bamboohr.com/careers/10/) |
+| CLO Virtual Fashion | R&D Intern | United States | Summer 2027 | 2027-01-01 | Not stated | [Apply](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) |
 | The Church of Jesus Christ of Latter-day Saints | Software Engineer Technical Intern | Riverton, UT, Lehi, UT | Summer 2027, Fall 2027 | 2027-01-01 | Not stated | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) |
 | Adidas | AI & Automation Engineering Intern - Software Engineering | Portland, OR | Summer 2027 | 2027-01-01 | Not stated | [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
+| Asbury Automotive Group | Software Development Intern | Sandy Springs, GA | — | 2027-01-01 | Not stated | [Apply](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) |
 | Stuller | Design Technologist Intern | Lafayette, LA | — | 2027-01-01 | Not stated | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | Synopsys | Technical-Engineering Intern | Sunnyvale, CA | Summer 2027 | 2026-12-31 | Not stated | [Apply](https://synopsys.avature.net/careers/JobDetail/20525) |
 | UBS | AI & Automation Intern | Birmingham, MI | — | 2026-12-31 | Not stated | [Apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
@@ -993,8 +996,11 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| WingSwept | Full Stack Web Developer Intern | Garner, NC | Spring 2027 | 2027-01-02 | Not stated | [Apply](https://wingswept.bamboohr.com/careers/10/) |
+| CLO Virtual Fashion | R&D Intern | United States | Summer 2027 | 2027-01-01 | Not stated | [Apply](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) |
 | The Church of Jesus Christ of Latter-day Saints | Software Engineer Technical Intern | Riverton, UT, Lehi, UT | Summer 2027, Fall 2027 | 2027-01-01 | Not stated | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) |
 | Adidas | AI & Automation Engineering Intern - Software Engineering | Portland, OR | Summer 2027 | 2027-01-01 | Not stated | [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
+| Asbury Automotive Group | Software Development Intern | Sandy Springs, GA | — | 2027-01-01 | Not stated | [Apply](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) |
 | Stuller | Design Technologist Intern | Lafayette, LA | — | 2027-01-01 | Not stated | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | Synopsys | Technical-Engineering Intern | Sunnyvale, CA | Summer 2027 | 2026-12-31 | Not stated | [Apply](https://synopsys.avature.net/careers/JobDetail/20525) |
 | UBS | AI & Automation Intern | Birmingham, MI | — | 2026-12-31 | Not stated | [Apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
@@ -1109,26 +1115,16 @@ _None yet. Add Apply links to [applied.txt](applied.txt), one per line._
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379258555/?ats=successfactors) |
 | Yazaki | Software Engineer Intern - EI Software | Canton, MI | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors) |
 | SPX Technologies | Software Engineer Generative AI Intern | Elk Grove Village, IL | Summer 2027 | 2026-12-26 | Not stated | [Apply](https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors) |
-| SMS group | Systems Engineering Co-op Intern | Pittsburgh, PA | — | 2026-12-25 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58) |
-| SMS group | Engineering Intern | East Pittsburgh, PA | Spring 2027 | 2026-12-25 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184) |
-| Randa Apparel & Accessories | IT Product/Project Management Intern | Rosemont, IL | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1) |
-| Drive Medical | Software Engineer 1 Intern | Somerset, PA | — | 2026-12-25 | Not stated | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101) |
-| Lockheed Martin | Engineering Intern - RMS Core | Mt Laurel Township, NJ | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478131488) |
-| Lockheed Martin | AI Software Engineer Intern - Enterprise Business Services | Georgia | — | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478549532) |
-| Lockheed Martin | AI Software Engineer Intern - Enterprise Business Services | Atlanta, GA | — | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478497993) |
-| Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477642584) |
-| Lockheed Martin | Software Engineer Intern - Technical, Space | Herndon, VA | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477645556) |
-| Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477645419) |
-| Lockheed Martin | Software Engineer Intern - Space | Littleton, CO | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477854794) |
-| Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478761923) |
-| Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | Summer 2027 | 2026-12-25 | Not stated | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478758564) |
 
 ## All open internships
 
 | Company | Role | Location | Season | Posted | Visa | Apply |
 |---|---|---|---|---|---|---|
+| WingSwept | Full Stack Web Developer Intern | Garner, NC | Spring 2027 | 2027-01-02 | Not stated | [Apply](https://wingswept.bamboohr.com/careers/10/) |
+| CLO Virtual Fashion | R&D Intern | United States | Summer 2027 | 2027-01-01 | Not stated | [Apply](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) |
 | The Church of Jesus Christ of Latter-day Saints | Software Engineer Technical Intern | Riverton, UT, Lehi, UT | Summer 2027, Fall 2027 | 2027-01-01 | Not stated | [Apply](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) |
 | Adidas | AI & Automation Engineering Intern - Software Engineering | Portland, OR | Summer 2027 | 2027-01-01 | Not stated | [Apply](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) |
+| Asbury Automotive Group | Software Development Intern | Sandy Springs, GA | — | 2027-01-01 | Not stated | [Apply](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983) |
 | Stuller | Design Technologist Intern | Lafayette, LA | — | 2027-01-01 | Not stated | [Apply](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US) |
 | Synopsys | Technical-Engineering Intern | Sunnyvale, CA | Summer 2027 | 2026-12-31 | Not stated | [Apply](https://synopsys.avature.net/careers/JobDetail/20525) |
 | UBS | AI & Automation Intern | Birmingham, MI | — | 2026-12-31 | Not stated | [Apply](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773) |
